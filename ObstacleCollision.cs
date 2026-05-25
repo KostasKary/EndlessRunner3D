@@ -10,8 +10,8 @@ public class ObstacleCollision : MonoBehaviour
     // Update is called once per frame
     void OnTriggerEnter(Collider other)
     {
-        this.gameObject.Getcomponent<BoxCollider>().enabled = false;
-        Player.Getcomponent<PlayerMove>().enabled = false;
+        this.gameObject.GetComponent<BoxCollider>().enabled = false;
+        Player.GetComponent<PlayerMove>().enabled = false;
         charModel.GetComponent<Animator>().Play("Stumble Backwards");
     }
 }
